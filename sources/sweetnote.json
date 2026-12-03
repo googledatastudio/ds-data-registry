@@ -1,0 +1,9 @@
+{
+  "id": "SWEETNOTE",
+  "name": "SweetNote",
+  "categories": ["RESEARCH", "MARKETING"],
+  "organization": "SWEETNOTE",
+  "iconUrl": "https://www.thesweetnote.com/assets/logo-sn-mark-96.png",
+  "sourceUrl": "https://www.thesweetnote.com/",
+  "dataVisibility": ["PRIVATE"]
+}
