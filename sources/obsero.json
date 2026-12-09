@@ -1,0 +1,9 @@
+{
+  "id": "OBSERO",
+  "name": "Obsero",
+  "categories": ["ANALYTICS"],
+  "organization": "OBSERO",
+  "iconUrl": "https://app.obsero.ai/favicon-96x96.png",
+  "sourceUrl": "https://obsero.ai",
+  "dataVisibility": ["PRIVATE"]
+}
