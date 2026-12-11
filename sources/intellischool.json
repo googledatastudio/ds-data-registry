@@ -1,0 +1,9 @@
+{
+  "id": "INTELLISCHOOL",
+  "name": "Intellischool",
+  "categories": ["EDUCATION"],
+  "organization": "INTELLISCHOOL",
+  "iconUrl": "https://intellischool.co/apple-touch-icon.png",
+  "sourceUrl": "https://intellischool.co/",
+  "dataVisibility": ["PRIVATE"]
+}
