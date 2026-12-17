@@ -1,0 +1,9 @@
+{
+  "id": "GRADES_COM",
+  "name": "Grades.com",
+  "categories": ["MARKETING", "CUSTOMER_SUPPORT"],
+  "organization": "GRADES_COM",
+  "iconUrl": "https://app.grades.com/assets/brand/apple-touch-icon.png",
+  "sourceUrl": "https://www.grades.com",
+  "dataVisibility": ["PRIVATE"]
+}
