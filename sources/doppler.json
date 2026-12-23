@@ -1,0 +1,10 @@
+{
+  "id": "DOPPLER",
+  "name": "Doppler",
+  "categories": ["EMAIL", "MARKETING"],
+  "organization": "MASTER_METRICS",
+  "iconUrl":
+    "https://mastermetrics-public-files.s3.us-east-2.amazonaws.com/mastermetrics-logo.png",
+  "sourceUrl": "https://www.fromdoppler.com",
+  "dataVisibility": ["PRIVATE"]
+}
