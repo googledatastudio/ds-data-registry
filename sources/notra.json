@@ -1,0 +1,9 @@
+{
+  "id": "NOTRA",
+  "name": "Notra",
+  "categories": ["SEO", "MARKETING", "ANALYTICS"],
+  "organization": "NOTRA",
+  "iconUrl": "https://www.usenotra.com/logo.svg",
+  "sourceUrl": "https://www.usenotra.com",
+  "dataVisibility": ["PRIVATE"]
+}
