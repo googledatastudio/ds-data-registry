@@ -1,0 +1,9 @@
+{
+  "id": "CROSSLY",
+  "name": "Crossly",
+  "categories": ["ECOMMERCE", "SALES"],
+  "organization": "CROSSLY",
+  "iconUrl": "https://crossly.net/logo-112.png",
+  "sourceUrl": "https://crossly.net/",
+  "dataVisibility": ["PRIVATE"]
+}
