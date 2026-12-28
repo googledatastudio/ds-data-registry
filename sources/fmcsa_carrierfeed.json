@@ -1,0 +1,9 @@
+{
+  "id": "FMCSA_CARRIERFEED",
+  "name": "FMCSA CarrierFeed",
+  "categories": ["PUBLIC_DATA"],
+  "organization": "LISTINGRAIL",
+  "iconUrl": "https://fmcsa.listingrail.com/looker-studio/logo.png",
+  "sourceUrl": "https://fmcsa.listingrail.com/looker-studio/",
+  "dataVisibility": ["PUBLIC"]
+}
