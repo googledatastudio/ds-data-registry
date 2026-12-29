@@ -1,0 +1,9 @@
+{
+  "id": "SEARCHLY",
+  "name": "Searchly",
+  "categories": ["ANALYTICS", "MARKETING", "SEO", "Artificial Intelligence"],
+  "organization": "SEARCHLY",
+  "iconUrl": "https://www.trysearchly.com/assets/apple-icon.png",
+  "sourceUrl": "https://www.trysearchly.com",
+  "dataVisibility": ["PRIVATE"]
+}
