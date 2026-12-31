@@ -1,0 +1,9 @@
+{
+  "id": "AUTARIO",
+  "name": "autario",
+  "categories": ["MARKETING", "ANALYTICS", "ECOMMERCE"],
+  "organization": "AUTARIO",
+  "iconUrl": "https://autario.com/logo192.png",
+  "sourceUrl": "https://autario.com",
+  "dataVisibility": ["PRIVATE"]
+}
