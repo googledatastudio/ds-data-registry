@@ -1,0 +1,10 @@
+{
+  "id": "WALMART_CONNECT",
+  "name": "Walmart Connect",
+  "categories": ["ADVERTISING"],
+  "organization": "WALMART",
+  "iconUrl":
+    "https://adzviser.com/assets/images/walmart.png",
+  "sourceUrl": "https://www.walmartconnect.com/",
+  "dataVisibility": ["PRIVATE"]
+}
